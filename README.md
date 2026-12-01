@@ -4,7 +4,7 @@
 A relational database schema designed for a healthcare platform to execute backend data validation, verify data integrity, and perform SQL testing.
 
 ## Database Schema
-- 6 Relational Tables: Departments, Doctors, Patients, Appointments, Invoices, and Medical_Records.
+- 5 Relational Tables: Departments, Doctors, Patients, Appointments, and Invoices.
 
 ## Key SQL Testing Scenarios
 - Data Filtering: Extracting active patient records (WHERE).
